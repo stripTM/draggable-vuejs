@@ -9,7 +9,7 @@
   </section>
 </template>
 <script>
-import Hijo from './Hijo'
+import Hijo from './Hijo.vue'
 import {draggable} from '../mixins/draggable'
 
 export default {
@@ -176,7 +176,6 @@ export default {
       box-shadow: 0 0 0 0 rgba(0, 0, 0, 0.80) inset,
         2rem 0px 1rem -1rem rgba(0, 0, 0, 0.80) inset;
     }
-    */
   .draggable li {
     background-color: #cac;
     transition: background-color 0.3s;

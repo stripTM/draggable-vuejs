@@ -52,7 +52,7 @@ export const draggable = {
       // Cuando entran nuevos contenidos puede cambiar el tamaño del contenedor
       this.setDimensions()
   },
-  destroyed() {
+  unmounted() {
       if (this.$refs.drag) {
           if ('ontouchstart' in window) {
               this.$refs.drag.removeEventListener('touchstart', this.handleMouseDown)
